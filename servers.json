@@ -1,11 +1,15 @@
 {
   "servers": [
     {
+      "name": "My Mac Private Anisette",
+      "address": "https://tucson-frank-retailers-algebra.trycloudflare.com"
+    },
+    {
       "name": "mac-ani.jkcoxson.com",
       "address": "https://mac-ani.jkcoxson.com"
     },
     {
-      "name": "My Private Anisette",
+      "name": "My Private Anisette (Render)",
       "address": "https://anisette-v3-server-w49j.onrender.com"
     }
   ]
