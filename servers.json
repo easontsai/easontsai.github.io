@@ -1,6 +1,10 @@
 {
   "servers": [
     {
+      "name": "mac-ani.jkcoxson.com",
+      "address": "https://mac-ani.jkcoxson.com"
+    },
+    {
       "name": "My Private Anisette",
       "address": "https://anisette-v3-server-w49j.onrender.com"
     }
