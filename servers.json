@@ -1,0 +1,8 @@
+{
+  "servers": [
+    {
+      "name": "My Private Anisette",
+      "address": "https://anisette-v3-server-w49j.onrender.com"
+    }
+  ]
+}
